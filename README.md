@@ -1,5 +1,8 @@
 # Gupta Elite Events – Website & Admin Panel
 https://gupta-elite-events.onrender.com/
+
+
+
 A full-stack MERN-based event management platform for **Gupta Elite Events**, designed to manage wedding enquiries, bookings, events, expenses, payments, customer reviews, and business performance.
 
 ## Tech Stack
